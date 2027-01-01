@@ -1,8 +1,8 @@
-##### Data Dictionary
+#### Data Dictionary
 
 
 
-###### 1\. Overview
+##### 1\. Overview
 
 
 
@@ -14,17 +14,13 @@ The dataset contains historical loan-level information, including borrower chara
 
 
 
-###### 2\. Original Dataset Fields
+##### 2\. Original Dataset Fields
 
 
 
-&#x20;  **Field                           Description                                         Usage in Analysis**
+   **Field                           Description                                         Usage in Analysis**
 
-**\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_**
-
-
-
-&#x20;   id                Unique identifier assigned to each loan               Identifies individual loan records
+*id*                     Unique identifier assigned to each loan               Identifies individual loan records
 
 *loan\_status*            Current or final status of the loan           Identifies Fully Paid, Charged Off and Current loans
 
@@ -50,16 +46,11 @@ The dataset contains historical loan-level information, including borrower chara
 
 
 
-###### 3\. Tableau Calculated Fields
+##### 3\. Tableau Calculated Fields
 
 
 
 &#x20;   **Calculated Field                                        Description                                                   Calculation**
-
-
-
-**\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_**
-
 
 
 *Closed Loan Flag*                           Identifies loans with a final repayment outcome             1 for Fully Paid or Charged Off; otherwise 0
@@ -82,7 +73,7 @@ The dataset contains historical loan-level information, including borrower chara
 
 
 
-###### 4\. Important Business Definitions
+##### 4\. Important Business Definitions
 
 
 
@@ -110,7 +101,7 @@ The dataset contains historical loan-level information, including borrower chara
 
 
 
-###### 5\. Data Filtering
+##### 5\. Data Filtering
 
 
 
