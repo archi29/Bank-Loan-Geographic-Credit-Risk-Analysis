@@ -16,34 +16,22 @@ The dataset contains historical loan-level information, including borrower chara
 
 ##### 2\. Original Dataset Fields
 
+## 2. Original Dataset Fields
 
-
-   **Field                           Description                                         Usage in Analysis**
-
-*id*                     Unique identifier assigned to each loan               Identifies individual loan records
-
-*loan\_status*            Current or final status of the loan           Identifies Fully Paid, Charged Off and Current loans
-
-*address\_state*         U.S. state associated with the borrower                         Geographic analysis
-
-*grade*                Loan credit grade assigned to the borrower                Compares charge-off rates by loan grade
-
-*loan\_amount*                Original amount of the loan                    Examines loan amounts and closed-loan volume
-
-*int\_rate*               Interest rate assigned to the loan               Describes loan pricing and risk characteristics
-
-*term*                         Loan repayment term                                   Supports analysis by loan term
-
-*annual\_income*         Borrower's reported annual income                          Borrower financial information
-
-*dti*                         Debt-to-income ratio                           Measures borrower debt relative to income
-
-*installment*              Scheduled monthly loan payment                          Describes repayment obligations
-
-*total\_acc*             Total number of credit accounts reported                  Describes borrower credit history
-
-*issue\_date*                   Date the loan was issued                             Identifies loan origination timing
-
+| Field | Description | Usage in Analysis |
+|---|---|---|
+| `id` | Unique identifier assigned to each loan | Identifies individual loan records |
+| `loan_status` | Current or final status of the loan | Identifies Fully Paid, Charged Off and Current loans |
+| `address_state` | U.S. state associated with the borrower | Geographic analysis |
+| `grade` | Loan credit grade assigned to the borrower | Compares charge-off rates by loan grade |
+| `loan_amount` | Original amount of the loan | Examines loan amounts and closed-loan volume |
+| `int_rate` | Interest rate assigned to the loan | Describes loan pricing and risk characteristics |
+| `term` | Loan repayment term | Supports analysis by loan term |
+| `annual_income` | Borrower's reported annual income | Borrower financial information |
+| `dti` | Debt-to-income ratio | Measures borrower debt relative to income |
+| `installment` | Scheduled monthly loan payment | Describes repayment obligations |
+| `total_acc` | Total number of credit accounts reported | Describes borrower credit history |
+| `issue_date` | Date the loan was issued | Identifies loan origination timing |
 
 
 ##### 3\. Tableau Calculated Fields
