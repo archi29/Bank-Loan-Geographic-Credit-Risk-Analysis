@@ -16,8 +16,6 @@ The dataset contains historical loan-level information, including borrower chara
 
 ##### 2\. Original Dataset Fields
 
-## 2. Original Dataset Fields
-
 | Field | Description | Usage in Analysis |
 |---|---|---|
 | `id` | Unique identifier assigned to each loan | Identifies individual loan records |
@@ -36,29 +34,17 @@ The dataset contains historical loan-level information, including borrower chara
 
 ##### 3\. Tableau Calculated Fields
 
-
-
-&#x20;   **Calculated Field                                        Description                                                   Calculation**
-
-
-*Closed Loan Flag*                           Identifies loans with a final repayment outcome             1 for Fully Paid or Charged Off; otherwise 0
-
-*Charged Off Loan Flag*                               Identifies charged-off loans                            1 for Charged Off; otherwise 0
-
-*State Closed Loan Count*                         Total closed loans within each state                            SUM of Closed Loan Flag
-
-*State Charged Off Loan Count*                  Total charged-off loans within each state                       SUM of Charged Off Loan Flag
-
-*State Charge-Off Rate*                 Percentage of closed loans charged off within each state              Charged-Off Loans / Closed Loans
-
-*Closed Loan Amount*                      Loan amount for loans with a final repayment outcome    Loan amount for Fully Paid or Charged Off loans; otherwise 0
-
-*KPI - Total Closed Loans*                Total number of closed loans in the filtered dataset                    SUM of Closed Loan Flag
-
-*KPI - Total Charged-Off Loans*        Total number of charged-off loans in the filtered dataset                       SUM of Charged Off Loan Flag
-
-*KPI - Portfolio Charge-Off Rate*           Overall charge-off rate for the filtered portfolio             Total Charged-Off Loans / Total Closed Loans
-
+| Calculated Field | Description | Calculation |
+|---|---|---|
+| `Closed Loan Flag` | Identifies loans with a final repayment outcome | 1 for Fully Paid or Charged Off; otherwise 0 |
+| `Charged Off Loan Flag` | Identifies charged-off loans | 1 for Charged Off; otherwise 0 |
+| `State Closed Loan Count` | Total closed loans within each state | SUM of Closed Loan Flag |
+| `State Charged Off Loan Count` | Total charged-off loans within each state | SUM of Charged Off Loan Flag |
+| `State Charge-Off Rate` | Percentage of closed loans charged off within each state | Charged-Off Loans / Closed Loans |
+| `Closed Loan Amount` | Loan amount for loans with a final repayment outcome | Loan amount for Fully Paid or Charged Off loans; otherwise 0 |
+| `KPI - Total Closed Loans` | Total number of closed loans in the filtered dataset | SUM of Closed Loan Flag |
+| `KPI - Total Charged-Off Loans` | Total number of charged-off loans in the filtered dataset | SUM of Charged Off Loan Flag |
+| `KPI - Portfolio Charge-Off Rate` | Overall charge-off rate for the filtered portfolio | Total Charged-Off Loans / Total Closed Loans |
 
 
 ##### 4\. Important Business Definitions
